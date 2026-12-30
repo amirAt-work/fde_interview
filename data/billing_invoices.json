@@ -1,0 +1,530 @@
+[
+  {
+    "invoice_id": "INV-0001",
+    "order_id": "ORD-1001",
+    "carrier": "FastFreight",
+    "amount": "$600.00",
+    "currency": "USD",
+    "invoice_date": "12/30/2026"
+  },
+  {
+    "invoice_id": "INV-0002",
+    "order_id": "ORD-1002",
+    "carrier": "AeroLogix",
+    "amount": "$300.00",
+    "currency": "USD",
+    "invoice_date": "Dec 27, 2026"
+  },
+  {
+    "invoice_id": "INV-0003",
+    "order_id": "ORD-1003",
+    "carrier": "FastFreight",
+    "amount": "$300.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-30"
+  },
+  {
+    "invoice_id": "INV-0004",
+    "order_id": "ORD-1004",
+    "carrier": "FastFreight",
+    "amount": "$850.00",
+    "currency": "USD",
+    "invoice_date": "12/24/2026"
+  },
+  {
+    "invoice_id": "INV-0005",
+    "order_id": "ORD-1005",
+    "carrier": "MetroHaul",
+    "amount": "$450.00",
+    "currency": "USD",
+    "invoice_date": "Dec 30, 2026"
+  },
+  {
+    "invoice_id": "INV-0006",
+    "order_id": "ORD-1006",
+    "carrier": "MetroHaul",
+    "amount": "$450.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-26"
+  },
+  {
+    "invoice_id": "INV-0007",
+    "order_id": "ORD-1007",
+    "carrier": "FastFreight",
+    "amount": "$300.00",
+    "currency": "USD",
+    "invoice_date": "12/18/2026"
+  },
+  {
+    "invoice_id": "INV-0008",
+    "order_id": "ORD-1008",
+    "carrier": "MetroHaul",
+    "amount": "$850.00",
+    "currency": "USD",
+    "invoice_date": "Dec 29, 2026"
+  },
+  {
+    "invoice_id": "INV-0009",
+    "order_id": "ORD-1009",
+    "carrier": "QuickShip",
+    "amount": "$600.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0010",
+    "order_id": "ORD-1010",
+    "carrier": "MetroHaul",
+    "amount": "\u20ac277.78",
+    "currency": "EUR",
+    "invoice_date": "12/24/2026"
+  },
+  {
+    "invoice_id": "INV-0011",
+    "order_id": "ORD-1011",
+    "carrier": "AeroLogix",
+    "amount": "$300.00",
+    "currency": "USD",
+    "invoice_date": "Dec 21, 2026"
+  },
+  {
+    "invoice_id": "INV-0012",
+    "order_id": "ORD-1012",
+    "carrier": "QuickShip",
+    "amount": "$850.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-22"
+  },
+  {
+    "invoice_id": "INV-0013",
+    "order_id": "ORD-1013",
+    "carrier": "AeroLogix",
+    "amount": "$600.00",
+    "currency": "USD",
+    "invoice_date": "12/19/2026"
+  },
+  {
+    "invoice_id": "INV-0014",
+    "order_id": "ORD-1014",
+    "carrier": "MetroHaul",
+    "amount": "$450.00",
+    "currency": "USD",
+    "invoice_date": "Dec 28, 2026"
+  },
+  {
+    "invoice_id": "INV-0015",
+    "order_id": "ORD-1015",
+    "carrier": "AeroLogix",
+    "amount": "$850.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-25"
+  },
+  {
+    "invoice_id": "INV-0016",
+    "order_id": "ORD-1016",
+    "carrier": "AeroLogix",
+    "amount": "$300.00",
+    "currency": "USD",
+    "invoice_date": "12/20/2026"
+  },
+  {
+    "invoice_id": "INV-0017",
+    "order_id": "ORD-1017",
+    "carrier": "MetroHaul",
+    "amount": "$600.00",
+    "currency": "USD",
+    "invoice_date": "Dec 18, 2026"
+  },
+  {
+    "invoice_id": "INV-0018",
+    "order_id": "ORD-1018",
+    "carrier": "MetroHaul",
+    "amount": "$850.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-24"
+  },
+  {
+    "invoice_id": "INV-0019",
+    "order_id": "ORD-1019",
+    "carrier": "QuickShip",
+    "amount": "$600.00",
+    "currency": "USD",
+    "invoice_date": "12/26/2026"
+  },
+  {
+    "invoice_id": "INV-0020",
+    "order_id": "ORD-1020",
+    "carrier": "MetroHaul",
+    "amount": "\u20ac787.04",
+    "currency": "EUR",
+    "invoice_date": "Dec 17, 2026"
+  },
+  {
+    "invoice_id": "INV-0021",
+    "order_id": "ORD-1021",
+    "carrier": "AeroLogix",
+    "amount": "$850.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-14"
+  },
+  {
+    "invoice_id": "INV-0022",
+    "order_id": "ORD-1022",
+    "carrier": "FastFreight",
+    "amount": "$450.00",
+    "currency": "USD",
+    "invoice_date": "12/26/2026"
+  },
+  {
+    "invoice_id": "INV-0023",
+    "order_id": "ORD-1023",
+    "carrier": "FastFreight",
+    "amount": "$850.00",
+    "currency": "USD",
+    "invoice_date": "Dec 18, 2026"
+  },
+  {
+    "invoice_id": "INV-0024",
+    "order_id": "ORD-1024",
+    "carrier": "MetroHaul",
+    "amount": "$300.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-30"
+  },
+  {
+    "invoice_id": "INV-0025",
+    "order_id": "ORD-1025",
+    "carrier": "MetroHaul",
+    "amount": "$300.00",
+    "currency": "USD",
+    "invoice_date": "12/20/2026"
+  },
+  {
+    "invoice_id": "INV-0026",
+    "order_id": "ORD-1026",
+    "carrier": "AeroLogix",
+    "amount": "$300.00",
+    "currency": "USD",
+    "invoice_date": "Dec 16, 2026"
+  },
+  {
+    "invoice_id": "INV-0027",
+    "order_id": "ORD-1027",
+    "carrier": "AeroLogix",
+    "amount": "$300.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-14"
+  },
+  {
+    "invoice_id": "INV-0028",
+    "order_id": "ORD-1028",
+    "carrier": "AeroLogix",
+    "amount": "$600.00",
+    "currency": "USD",
+    "invoice_date": "12/26/2026"
+  },
+  {
+    "invoice_id": "INV-0029",
+    "order_id": "ORD-1029",
+    "carrier": "FastFreight",
+    "amount": "$850.00",
+    "currency": "USD",
+    "invoice_date": "Dec 20, 2026"
+  },
+  {
+    "invoice_id": "INV-0030",
+    "order_id": "ORD-1030",
+    "carrier": "MetroHaul",
+    "amount": "\u20ac416.67",
+    "currency": "EUR",
+    "invoice_date": "2026-12-21"
+  },
+  {
+    "invoice_id": "INV-0031",
+    "order_id": "ORD-1031",
+    "carrier": "FastFreight",
+    "amount": "$850.00",
+    "currency": "USD",
+    "invoice_date": "12/28/2026"
+  },
+  {
+    "invoice_id": "INV-0032",
+    "order_id": "ORD-1032",
+    "carrier": "AeroLogix",
+    "amount": "$850.00",
+    "currency": "USD",
+    "invoice_date": "Dec 26, 2026"
+  },
+  {
+    "invoice_id": "INV-0033",
+    "order_id": "ORD-1033",
+    "carrier": "MetroHaul",
+    "amount": "$850.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-14"
+  },
+  {
+    "invoice_id": "INV-0034",
+    "order_id": "ORD-1034",
+    "carrier": "AeroLogix",
+    "amount": "$850.00",
+    "currency": "USD",
+    "invoice_date": "12/21/2026"
+  },
+  {
+    "invoice_id": "INV-0035",
+    "order_id": "ORD-1035",
+    "carrier": "FastFreight",
+    "amount": "$850.00",
+    "currency": "USD",
+    "invoice_date": "Dec 16, 2026"
+  },
+  {
+    "invoice_id": "INV-0036",
+    "order_id": "ORD-1036",
+    "carrier": "AeroLogix",
+    "amount": "$600.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0037",
+    "order_id": "ORD-1037",
+    "carrier": "FastFreight",
+    "amount": "$300.00",
+    "currency": "USD",
+    "invoice_date": "12/23/2026"
+  },
+  {
+    "invoice_id": "INV-0038",
+    "order_id": "ORD-1038",
+    "carrier": "FastFreight",
+    "amount": "$300.00",
+    "currency": "USD",
+    "invoice_date": "Dec 23, 2026"
+  },
+  {
+    "invoice_id": "INV-0039",
+    "order_id": "ORD-1039",
+    "carrier": "AeroLogix",
+    "amount": "$450.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-14"
+  },
+  {
+    "invoice_id": "INV-0040",
+    "order_id": "ORD-1040",
+    "carrier": "FastFreight",
+    "amount": "\u20ac416.67",
+    "currency": "EUR",
+    "invoice_date": "12/24/2026"
+  },
+  {
+    "invoice_id": "INV-0041",
+    "order_id": "ORD-1041",
+    "carrier": "FastFreight",
+    "amount": "$850.00",
+    "currency": "USD",
+    "invoice_date": "Dec 23, 2026"
+  },
+  {
+    "invoice_id": "INV-0042",
+    "order_id": "ORD-1042",
+    "carrier": "AeroLogix",
+    "amount": "$850.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-27"
+  },
+  {
+    "invoice_id": "INV-0043",
+    "order_id": "ORD-1043",
+    "carrier": "FastFreight",
+    "amount": "$300.00",
+    "currency": "USD",
+    "invoice_date": "12/16/2026"
+  },
+  {
+    "invoice_id": "INV-0044",
+    "order_id": "ORD-1044",
+    "carrier": "AeroLogix",
+    "amount": "$1,232.50",
+    "currency": "USD",
+    "invoice_date": "Dec 29, 2026"
+  },
+  {
+    "invoice_id": "INV-0045",
+    "order_id": "ORD-1045",
+    "carrier": "AeroLogix",
+    "amount": "$652.50",
+    "currency": "USD",
+    "invoice_date": "2026-12-24"
+  },
+  {
+    "invoice_id": "INV-0046",
+    "order_id": "ORD-1046",
+    "carrier": "AeroLogix",
+    "amount": "$652.50",
+    "currency": "USD",
+    "invoice_date": "12/17/2026"
+  },
+  {
+    "invoice_id": "INV-0047",
+    "order_id": "ORD-1047",
+    "carrier": "AeroLogix",
+    "amount": "$1,232.50",
+    "currency": "USD",
+    "invoice_date": "Dec 28, 2026"
+  },
+  {
+    "invoice_id": "INV-0048",
+    "order_id": "ORD-1048",
+    "carrier": "AeroLogix",
+    "amount": "$435.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-30"
+  },
+  {
+    "invoice_id": "INV-0049",
+    "order_id": "ORD-1049",
+    "carrier": "AeroLogix",
+    "amount": "$1,232.50",
+    "currency": "USD",
+    "invoice_date": "12/15/2026"
+  },
+  {
+    "invoice_id": "INV-0050",
+    "order_id": "ORD-1050",
+    "carrier": "AeroLogix",
+    "amount": "\u20ac1141.2",
+    "currency": "EUR",
+    "invoice_date": "Dec 25, 2026"
+  },
+  {
+    "invoice_id": "INV-0051",
+    "order_id": "ORD-1051",
+    "carrier": "AeroLogix",
+    "amount": "$870.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-16"
+  },
+  {
+    "invoice_id": "INV-0052",
+    "order_id": "ORD-1052",
+    "carrier": "QuickShip",
+    "amount": "$450.00",
+    "currency": "USD",
+    "invoice_date": "12/26/2026"
+  },
+  {
+    "invoice_id": "INV-0053",
+    "order_id": "ORD-1053",
+    "carrier": "FastFreight",
+    "amount": "$600.00",
+    "currency": "USD",
+    "invoice_date": "Dec 29, 2026"
+  },
+  {
+    "invoice_id": "INV-0054",
+    "order_id": "ORD-1054",
+    "carrier": "QuickShip",
+    "amount": "$450.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-14"
+  },
+  {
+    "invoice_id": "INV-0055",
+    "order_id": "ORD-1055",
+    "carrier": "FastFreight",
+    "amount": "$300.00",
+    "currency": "USD",
+    "invoice_date": "12/25/2026"
+  },
+  {
+    "invoice_id": "INV-0056",
+    "order_id": "ORD-1056",
+    "carrier": "AeroLogix",
+    "amount": "$300.00",
+    "currency": "USD",
+    "invoice_date": "Dec 18, 2026"
+  },
+  {
+    "invoice_id": "INV-0057",
+    "order_id": "ORD-1057",
+    "carrier": "FastFreight",
+    "amount": "$850.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0058",
+    "order_id": "ORD-1058",
+    "carrier": "MetroHaul",
+    "amount": "$450.00",
+    "currency": "USD",
+    "invoice_date": "12/22/2026"
+  },
+  {
+    "invoice_id": "INV-0059",
+    "order_id": "ORD-1059",
+    "carrier": "AeroLogix",
+    "amount": "$600.00",
+    "currency": "USD",
+    "invoice_date": "Dec 23, 2026"
+  },
+  {
+    "invoice_id": "INV-0060",
+    "order_id": "ORD-1059",
+    "carrier": "AeroLogix",
+    "amount": "$600.00",
+    "currency": "USD",
+    "invoice_date": "Dec 23, 2026"
+  },
+  {
+    "invoice_id": "INV-0061",
+    "order_id": "ORD-1060",
+    "carrier": "AeroLogix",
+    "amount": "$600.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-16"
+  },
+  {
+    "invoice_id": "INV-0062",
+    "order_id": "ORD-1060",
+    "carrier": "AeroLogix",
+    "amount": "\u20ac555.56",
+    "currency": "EUR",
+    "invoice_date": "2026-12-16"
+  },
+  {
+    "invoice_id": "INV-0063",
+    "order_id": "ORD-9901",
+    "carrier": "AeroLogix",
+    "amount": "$780.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-27"
+  },
+  {
+    "invoice_id": "INV-0064",
+    "order_id": "ORD-9902",
+    "carrier": "FastFreight",
+    "amount": "$920.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0065",
+    "order_id": "ORD-1005",
+    "carrier": "QuickShip",
+    "amount": "N/A",
+    "currency": "USD",
+    "invoice_date": "2026-12-25"
+  },
+  {
+    "invoice_id": "INV-0066",
+    "order_id": "",
+    "carrier": "MetroHaul",
+    "amount": "$400.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-25"
+  }
+]

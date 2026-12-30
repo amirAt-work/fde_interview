@@ -7,7 +7,9 @@ authors = [
     { name = "amirAt-work", email = "azhaan19imam@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "streamlit>=1.69.0",
+]
 
 [project.scripts]
 fde = "fde:main"
